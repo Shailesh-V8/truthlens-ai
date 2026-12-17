@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "TruthLens AI",
+    "slug": "truthlens-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.truthlensai.app"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow TruthLens to preview your camera with consent.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow TruthLens to record audio with consent."
+        }
+      ]
+    ]
+  }
+}
