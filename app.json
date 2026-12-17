@@ -1,24 +1,24 @@
 {
   "expo": {
-    "name": "TruthLens AI",
-    "slug": "truthlens-ai",
+    "name": "BehavIQ",
+    "slug": "behaviq",
     "version": "1.0.0",
     "orientation": "portrait",
     "android": {
-      "package": "com.truthlensai.app"
+      "package": "com.behaviq.app"
     },
     "plugins": [
       [
         "expo-camera",
         {
-          "cameraPermission": "Allow TruthLens to preview your camera with consent.",
+          "cameraPermission": "Allow BehavIQ to preview your camera with consent.",
           "recordAudioAndroid": false
         }
       ],
       [
         "expo-audio",
         {
-          "microphonePermission": "Allow TruthLens to record audio with consent."
+          "microphonePermission": "Allow BehavIQ to record audio with consent."
         }
       ]
     ]
