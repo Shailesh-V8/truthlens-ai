@@ -1,0 +1,4210 @@
+{
+  "Personality": [
+    {
+      "id": "0-0-0-0",
+      "dimension": "Openness",
+      "prompt": "During everyday routines, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-0-1",
+      "dimension": "Openness",
+      "prompt": "When working on a personal project, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-0-2",
+      "dimension": "Openness",
+      "prompt": "When plans change, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-0-3",
+      "dimension": "Openness",
+      "prompt": "During a shared activity, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-0-4",
+      "dimension": "Openness",
+      "prompt": "When I have spare time, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-0-5",
+      "dimension": "Openness",
+      "prompt": "When facing an unfamiliar task, I explore an unfamiliar approach.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-0",
+      "dimension": "Openness",
+      "prompt": "During everyday routines, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-1",
+      "dimension": "Openness",
+      "prompt": "When working on a personal project, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-2",
+      "dimension": "Openness",
+      "prompt": "When plans change, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-3",
+      "dimension": "Openness",
+      "prompt": "During a shared activity, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-4",
+      "dimension": "Openness",
+      "prompt": "When I have spare time, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-1-5",
+      "dimension": "Openness",
+      "prompt": "When facing an unfamiliar task, I seek an explanation for something new.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-0",
+      "dimension": "Openness",
+      "prompt": "During everyday routines, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-1",
+      "dimension": "Openness",
+      "prompt": "When working on a personal project, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-2",
+      "dimension": "Openness",
+      "prompt": "When plans change, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-3",
+      "dimension": "Openness",
+      "prompt": "During a shared activity, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-4",
+      "dimension": "Openness",
+      "prompt": "When I have spare time, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-2-5",
+      "dimension": "Openness",
+      "prompt": "When facing an unfamiliar task, I consider a different interpretation.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-0",
+      "dimension": "Openness",
+      "prompt": "During everyday routines, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-1",
+      "dimension": "Openness",
+      "prompt": "When working on a personal project, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-2",
+      "dimension": "Openness",
+      "prompt": "When plans change, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-3",
+      "dimension": "Openness",
+      "prompt": "During a shared activity, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-4",
+      "dimension": "Openness",
+      "prompt": "When I have spare time, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-3-5",
+      "dimension": "Openness",
+      "prompt": "When facing an unfamiliar task, I experiment with a new technique.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-0",
+      "dimension": "Openness",
+      "prompt": "During everyday routines, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-1",
+      "dimension": "Openness",
+      "prompt": "When working on a personal project, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-2",
+      "dimension": "Openness",
+      "prompt": "When plans change, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-3",
+      "dimension": "Openness",
+      "prompt": "During a shared activity, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-4",
+      "dimension": "Openness",
+      "prompt": "When I have spare time, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-0-4-5",
+      "dimension": "Openness",
+      "prompt": "When facing an unfamiliar task, I make room for creative ideas.",
+      "tip": "Try one unfamiliar approach and record what you learn.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-0",
+      "dimension": "Conscientiousness",
+      "prompt": "During everyday routines, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-1",
+      "dimension": "Conscientiousness",
+      "prompt": "When working on a personal project, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-2",
+      "dimension": "Conscientiousness",
+      "prompt": "When plans change, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-3",
+      "dimension": "Conscientiousness",
+      "prompt": "During a shared activity, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-4",
+      "dimension": "Conscientiousness",
+      "prompt": "When I have spare time, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-0-5",
+      "dimension": "Conscientiousness",
+      "prompt": "When facing an unfamiliar task, I outline the steps before beginning.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-0",
+      "dimension": "Conscientiousness",
+      "prompt": "During everyday routines, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-1",
+      "dimension": "Conscientiousness",
+      "prompt": "When working on a personal project, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-2",
+      "dimension": "Conscientiousness",
+      "prompt": "When plans change, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-3",
+      "dimension": "Conscientiousness",
+      "prompt": "During a shared activity, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-4",
+      "dimension": "Conscientiousness",
+      "prompt": "When I have spare time, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-1-5",
+      "dimension": "Conscientiousness",
+      "prompt": "When facing an unfamiliar task, I check progress against a plan.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-0",
+      "dimension": "Conscientiousness",
+      "prompt": "During everyday routines, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-1",
+      "dimension": "Conscientiousness",
+      "prompt": "When working on a personal project, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-2",
+      "dimension": "Conscientiousness",
+      "prompt": "When plans change, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-3",
+      "dimension": "Conscientiousness",
+      "prompt": "During a shared activity, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-4",
+      "dimension": "Conscientiousness",
+      "prompt": "When I have spare time, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-2-5",
+      "dimension": "Conscientiousness",
+      "prompt": "When facing an unfamiliar task, I finish commitments before taking on more.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-0",
+      "dimension": "Conscientiousness",
+      "prompt": "During everyday routines, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-1",
+      "dimension": "Conscientiousness",
+      "prompt": "When working on a personal project, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-2",
+      "dimension": "Conscientiousness",
+      "prompt": "When plans change, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-3",
+      "dimension": "Conscientiousness",
+      "prompt": "During a shared activity, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-4",
+      "dimension": "Conscientiousness",
+      "prompt": "When I have spare time, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-3-5",
+      "dimension": "Conscientiousness",
+      "prompt": "When facing an unfamiliar task, I organise materials for later use.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-0",
+      "dimension": "Conscientiousness",
+      "prompt": "During everyday routines, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-1",
+      "dimension": "Conscientiousness",
+      "prompt": "When working on a personal project, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-2",
+      "dimension": "Conscientiousness",
+      "prompt": "When plans change, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-3",
+      "dimension": "Conscientiousness",
+      "prompt": "During a shared activity, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-4",
+      "dimension": "Conscientiousness",
+      "prompt": "When I have spare time, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-1-4-5",
+      "dimension": "Conscientiousness",
+      "prompt": "When facing an unfamiliar task, I review details before completing work.",
+      "tip": "Create a short checklist for one recurring task.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-0",
+      "dimension": "Extraversion",
+      "prompt": "During everyday routines, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-1",
+      "dimension": "Extraversion",
+      "prompt": "When working on a personal project, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-2",
+      "dimension": "Extraversion",
+      "prompt": "When plans change, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-3",
+      "dimension": "Extraversion",
+      "prompt": "During a shared activity, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-4",
+      "dimension": "Extraversion",
+      "prompt": "When I have spare time, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-0-5",
+      "dimension": "Extraversion",
+      "prompt": "When facing an unfamiliar task, I initiate a conversation.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-0",
+      "dimension": "Extraversion",
+      "prompt": "During everyday routines, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-1",
+      "dimension": "Extraversion",
+      "prompt": "When working on a personal project, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-2",
+      "dimension": "Extraversion",
+      "prompt": "When plans change, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-3",
+      "dimension": "Extraversion",
+      "prompt": "During a shared activity, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-4",
+      "dimension": "Extraversion",
+      "prompt": "When I have spare time, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-1-5",
+      "dimension": "Extraversion",
+      "prompt": "When facing an unfamiliar task, I share an idea aloud.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-0",
+      "dimension": "Extraversion",
+      "prompt": "During everyday routines, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-1",
+      "dimension": "Extraversion",
+      "prompt": "When working on a personal project, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-2",
+      "dimension": "Extraversion",
+      "prompt": "When plans change, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-3",
+      "dimension": "Extraversion",
+      "prompt": "During a shared activity, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-4",
+      "dimension": "Extraversion",
+      "prompt": "When I have spare time, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-2-5",
+      "dimension": "Extraversion",
+      "prompt": "When facing an unfamiliar task, I seek opportunities for group interaction.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-0",
+      "dimension": "Extraversion",
+      "prompt": "During everyday routines, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-1",
+      "dimension": "Extraversion",
+      "prompt": "When working on a personal project, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-2",
+      "dimension": "Extraversion",
+      "prompt": "When plans change, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-3",
+      "dimension": "Extraversion",
+      "prompt": "During a shared activity, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-4",
+      "dimension": "Extraversion",
+      "prompt": "When I have spare time, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-3-5",
+      "dimension": "Extraversion",
+      "prompt": "When facing an unfamiliar task, I introduce myself to someone new.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-0",
+      "dimension": "Extraversion",
+      "prompt": "During everyday routines, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-1",
+      "dimension": "Extraversion",
+      "prompt": "When working on a personal project, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-2",
+      "dimension": "Extraversion",
+      "prompt": "When plans change, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-3",
+      "dimension": "Extraversion",
+      "prompt": "During a shared activity, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-4",
+      "dimension": "Extraversion",
+      "prompt": "When I have spare time, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-2-4-5",
+      "dimension": "Extraversion",
+      "prompt": "When facing an unfamiliar task, I choose a social activity.",
+      "tip": "Notice which social settings energise you.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-0",
+      "dimension": "Agreeableness",
+      "prompt": "During everyday routines, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-1",
+      "dimension": "Agreeableness",
+      "prompt": "When working on a personal project, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-2",
+      "dimension": "Agreeableness",
+      "prompt": "When plans change, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-3",
+      "dimension": "Agreeableness",
+      "prompt": "During a shared activity, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-4",
+      "dimension": "Agreeableness",
+      "prompt": "When I have spare time, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-0-5",
+      "dimension": "Agreeableness",
+      "prompt": "When facing an unfamiliar task, I consider another person's preferences.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-0",
+      "dimension": "Agreeableness",
+      "prompt": "During everyday routines, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-1",
+      "dimension": "Agreeableness",
+      "prompt": "When working on a personal project, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-2",
+      "dimension": "Agreeableness",
+      "prompt": "When plans change, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-3",
+      "dimension": "Agreeableness",
+      "prompt": "During a shared activity, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-4",
+      "dimension": "Agreeableness",
+      "prompt": "When I have spare time, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-1-5",
+      "dimension": "Agreeableness",
+      "prompt": "When facing an unfamiliar task, I look for a mutually acceptable solution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-0",
+      "dimension": "Agreeableness",
+      "prompt": "During everyday routines, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-1",
+      "dimension": "Agreeableness",
+      "prompt": "When working on a personal project, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-2",
+      "dimension": "Agreeableness",
+      "prompt": "When plans change, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-3",
+      "dimension": "Agreeableness",
+      "prompt": "During a shared activity, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-4",
+      "dimension": "Agreeableness",
+      "prompt": "When I have spare time, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-2-5",
+      "dimension": "Agreeableness",
+      "prompt": "When facing an unfamiliar task, I offer practical help.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-0",
+      "dimension": "Agreeableness",
+      "prompt": "During everyday routines, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-1",
+      "dimension": "Agreeableness",
+      "prompt": "When working on a personal project, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-2",
+      "dimension": "Agreeableness",
+      "prompt": "When plans change, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-3",
+      "dimension": "Agreeableness",
+      "prompt": "During a shared activity, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-4",
+      "dimension": "Agreeableness",
+      "prompt": "When I have spare time, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-3-5",
+      "dimension": "Agreeableness",
+      "prompt": "When facing an unfamiliar task, I acknowledge a different viewpoint.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-0",
+      "dimension": "Agreeableness",
+      "prompt": "During everyday routines, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-1",
+      "dimension": "Agreeableness",
+      "prompt": "When working on a personal project, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-2",
+      "dimension": "Agreeableness",
+      "prompt": "When plans change, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-3",
+      "dimension": "Agreeableness",
+      "prompt": "During a shared activity, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-4",
+      "dimension": "Agreeableness",
+      "prompt": "When I have spare time, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-3-4-5",
+      "dimension": "Agreeableness",
+      "prompt": "When facing an unfamiliar task, I make room for another person's contribution.",
+      "tip": "Summarise a different viewpoint before sharing yours.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-0",
+      "dimension": "Emotional stability",
+      "prompt": "During everyday routines, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-1",
+      "dimension": "Emotional stability",
+      "prompt": "When working on a personal project, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-2",
+      "dimension": "Emotional stability",
+      "prompt": "When plans change, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-3",
+      "dimension": "Emotional stability",
+      "prompt": "During a shared activity, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-4",
+      "dimension": "Emotional stability",
+      "prompt": "When I have spare time, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-0-5",
+      "dimension": "Emotional stability",
+      "prompt": "When facing an unfamiliar task, I regain my focus after a setback.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-0",
+      "dimension": "Emotional stability",
+      "prompt": "During everyday routines, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-1",
+      "dimension": "Emotional stability",
+      "prompt": "When working on a personal project, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-2",
+      "dimension": "Emotional stability",
+      "prompt": "When plans change, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-3",
+      "dimension": "Emotional stability",
+      "prompt": "During a shared activity, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-4",
+      "dimension": "Emotional stability",
+      "prompt": "When I have spare time, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-1-5",
+      "dimension": "Emotional stability",
+      "prompt": "When facing an unfamiliar task, I adjust when expectations change.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-0",
+      "dimension": "Emotional stability",
+      "prompt": "During everyday routines, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-1",
+      "dimension": "Emotional stability",
+      "prompt": "When working on a personal project, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-2",
+      "dimension": "Emotional stability",
+      "prompt": "When plans change, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-3",
+      "dimension": "Emotional stability",
+      "prompt": "During a shared activity, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-4",
+      "dimension": "Emotional stability",
+      "prompt": "When I have spare time, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-2-5",
+      "dimension": "Emotional stability",
+      "prompt": "When facing an unfamiliar task, I maintain perspective under pressure.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-0",
+      "dimension": "Emotional stability",
+      "prompt": "During everyday routines, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-1",
+      "dimension": "Emotional stability",
+      "prompt": "When working on a personal project, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-2",
+      "dimension": "Emotional stability",
+      "prompt": "When plans change, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-3",
+      "dimension": "Emotional stability",
+      "prompt": "During a shared activity, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-4",
+      "dimension": "Emotional stability",
+      "prompt": "When I have spare time, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-3-5",
+      "dimension": "Emotional stability",
+      "prompt": "When facing an unfamiliar task, I recover after a frustrating interaction.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-0",
+      "dimension": "Emotional stability",
+      "prompt": "During everyday routines, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-1",
+      "dimension": "Emotional stability",
+      "prompt": "When working on a personal project, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-2",
+      "dimension": "Emotional stability",
+      "prompt": "When plans change, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-3",
+      "dimension": "Emotional stability",
+      "prompt": "During a shared activity, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-4",
+      "dimension": "Emotional stability",
+      "prompt": "When I have spare time, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    },
+    {
+      "id": "0-4-4-5",
+      "dimension": "Emotional stability",
+      "prompt": "When facing an unfamiliar task, I continue calmly despite uncertainty.",
+      "tip": "Reflect on one strategy that helps you recover from setbacks.",
+      "reverse": false
+    }
+  ],
+  "Leadership": [
+    {
+      "id": "1-0-0-0",
+      "dimension": "Strategy",
+      "prompt": "When starting a project, I connect immediate tasks to longer-term goals.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-0-1",
+      "dimension": "Strategy",
+      "prompt": "During a routine team discussion, I connect immediate tasks to longer-term goals.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-0-2",
+      "dimension": "Strategy",
+      "prompt": "When deadlines are tight, I connect immediate tasks to longer-term goals.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-0-3",
+      "dimension": "Strategy",
+      "prompt": "When responsibilities change, I connect immediate tasks to longer-term goals.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-0-4",
+      "dimension": "Strategy",
+      "prompt": "When reviewing progress, I connect immediate tasks to longer-term goals.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-1-0",
+      "dimension": "Strategy",
+      "prompt": "When starting a project, I identify competing priorities.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-1-1",
+      "dimension": "Strategy",
+      "prompt": "During a routine team discussion, I identify competing priorities.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-1-2",
+      "dimension": "Strategy",
+      "prompt": "When deadlines are tight, I identify competing priorities.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-1-3",
+      "dimension": "Strategy",
+      "prompt": "When responsibilities change, I identify competing priorities.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-1-4",
+      "dimension": "Strategy",
+      "prompt": "When reviewing progress, I identify competing priorities.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-2-0",
+      "dimension": "Strategy",
+      "prompt": "When starting a project, I consider future consequences.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-2-1",
+      "dimension": "Strategy",
+      "prompt": "During a routine team discussion, I consider future consequences.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-2-2",
+      "dimension": "Strategy",
+      "prompt": "When deadlines are tight, I consider future consequences.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-2-3",
+      "dimension": "Strategy",
+      "prompt": "When responsibilities change, I consider future consequences.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-0-2-4",
+      "dimension": "Strategy",
+      "prompt": "When reviewing progress, I consider future consequences.",
+      "tip": "Write down the long-term purpose of a current task.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-0-0",
+      "dimension": "Decision-making",
+      "prompt": "When starting a project, I compare alternatives using evidence.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-0-1",
+      "dimension": "Decision-making",
+      "prompt": "During a routine team discussion, I compare alternatives using evidence.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-0-2",
+      "dimension": "Decision-making",
+      "prompt": "When deadlines are tight, I compare alternatives using evidence.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-0-3",
+      "dimension": "Decision-making",
+      "prompt": "When responsibilities change, I compare alternatives using evidence.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-0-4",
+      "dimension": "Decision-making",
+      "prompt": "When reviewing progress, I compare alternatives using evidence.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-1-0",
+      "dimension": "Decision-making",
+      "prompt": "When starting a project, I identify missing information.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-1-1",
+      "dimension": "Decision-making",
+      "prompt": "During a routine team discussion, I identify missing information.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-1-2",
+      "dimension": "Decision-making",
+      "prompt": "When deadlines are tight, I identify missing information.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-1-3",
+      "dimension": "Decision-making",
+      "prompt": "When responsibilities change, I identify missing information.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-1-4",
+      "dimension": "Decision-making",
+      "prompt": "When reviewing progress, I identify missing information.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-2-0",
+      "dimension": "Decision-making",
+      "prompt": "When starting a project, I explain the reasoning behind a choice.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-2-1",
+      "dimension": "Decision-making",
+      "prompt": "During a routine team discussion, I explain the reasoning behind a choice.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-2-2",
+      "dimension": "Decision-making",
+      "prompt": "When deadlines are tight, I explain the reasoning behind a choice.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-2-3",
+      "dimension": "Decision-making",
+      "prompt": "When responsibilities change, I explain the reasoning behind a choice.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-1-2-4",
+      "dimension": "Decision-making",
+      "prompt": "When reviewing progress, I explain the reasoning behind a choice.",
+      "tip": "Record alternatives and decision criteria.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-0-0",
+      "dimension": "Delegation",
+      "prompt": "When starting a project, I clarify ownership.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-0-1",
+      "dimension": "Delegation",
+      "prompt": "During a routine team discussion, I clarify ownership.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-0-2",
+      "dimension": "Delegation",
+      "prompt": "When deadlines are tight, I clarify ownership.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-0-3",
+      "dimension": "Delegation",
+      "prompt": "When responsibilities change, I clarify ownership.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-0-4",
+      "dimension": "Delegation",
+      "prompt": "When reviewing progress, I clarify ownership.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-1-0",
+      "dimension": "Delegation",
+      "prompt": "When starting a project, I match responsibilities to available skills.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-1-1",
+      "dimension": "Delegation",
+      "prompt": "During a routine team discussion, I match responsibilities to available skills.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-1-2",
+      "dimension": "Delegation",
+      "prompt": "When deadlines are tight, I match responsibilities to available skills.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-1-3",
+      "dimension": "Delegation",
+      "prompt": "When responsibilities change, I match responsibilities to available skills.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-1-4",
+      "dimension": "Delegation",
+      "prompt": "When reviewing progress, I match responsibilities to available skills.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-2-0",
+      "dimension": "Delegation",
+      "prompt": "When starting a project, I agree on check-in points.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-2-1",
+      "dimension": "Delegation",
+      "prompt": "During a routine team discussion, I agree on check-in points.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-2-2",
+      "dimension": "Delegation",
+      "prompt": "When deadlines are tight, I agree on check-in points.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-2-3",
+      "dimension": "Delegation",
+      "prompt": "When responsibilities change, I agree on check-in points.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-2-2-4",
+      "dimension": "Delegation",
+      "prompt": "When reviewing progress, I agree on check-in points.",
+      "tip": "Define an outcome and owner for a delegated task.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-0-0",
+      "dimension": "Accountability",
+      "prompt": "When starting a project, I acknowledge my contribution to a problem.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-0-1",
+      "dimension": "Accountability",
+      "prompt": "During a routine team discussion, I acknowledge my contribution to a problem.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-0-2",
+      "dimension": "Accountability",
+      "prompt": "When deadlines are tight, I acknowledge my contribution to a problem.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-0-3",
+      "dimension": "Accountability",
+      "prompt": "When responsibilities change, I acknowledge my contribution to a problem.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-0-4",
+      "dimension": "Accountability",
+      "prompt": "When reviewing progress, I acknowledge my contribution to a problem.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-1-0",
+      "dimension": "Accountability",
+      "prompt": "When starting a project, I follow up on commitments.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-1-1",
+      "dimension": "Accountability",
+      "prompt": "During a routine team discussion, I follow up on commitments.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-1-2",
+      "dimension": "Accountability",
+      "prompt": "When deadlines are tight, I follow up on commitments.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-1-3",
+      "dimension": "Accountability",
+      "prompt": "When responsibilities change, I follow up on commitments.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-1-4",
+      "dimension": "Accountability",
+      "prompt": "When reviewing progress, I follow up on commitments.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-2-0",
+      "dimension": "Accountability",
+      "prompt": "When starting a project, I communicate delays early.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-2-1",
+      "dimension": "Accountability",
+      "prompt": "During a routine team discussion, I communicate delays early.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-2-2",
+      "dimension": "Accountability",
+      "prompt": "When deadlines are tight, I communicate delays early.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-2-3",
+      "dimension": "Accountability",
+      "prompt": "When responsibilities change, I communicate delays early.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-3-2-4",
+      "dimension": "Accountability",
+      "prompt": "When reviewing progress, I communicate delays early.",
+      "tip": "Review one commitment and its next action.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-0-0",
+      "dimension": "Coaching",
+      "prompt": "When starting a project, I ask questions before offering advice.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-0-1",
+      "dimension": "Coaching",
+      "prompt": "During a routine team discussion, I ask questions before offering advice.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-0-2",
+      "dimension": "Coaching",
+      "prompt": "When deadlines are tight, I ask questions before offering advice.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-0-3",
+      "dimension": "Coaching",
+      "prompt": "When responsibilities change, I ask questions before offering advice.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-0-4",
+      "dimension": "Coaching",
+      "prompt": "When reviewing progress, I ask questions before offering advice.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-1-0",
+      "dimension": "Coaching",
+      "prompt": "When starting a project, I give specific developmental feedback.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-1-1",
+      "dimension": "Coaching",
+      "prompt": "During a routine team discussion, I give specific developmental feedback.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-1-2",
+      "dimension": "Coaching",
+      "prompt": "When deadlines are tight, I give specific developmental feedback.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-1-3",
+      "dimension": "Coaching",
+      "prompt": "When responsibilities change, I give specific developmental feedback.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-1-4",
+      "dimension": "Coaching",
+      "prompt": "When reviewing progress, I give specific developmental feedback.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-2-0",
+      "dimension": "Coaching",
+      "prompt": "When starting a project, I agree on a learning goal.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-2-1",
+      "dimension": "Coaching",
+      "prompt": "During a routine team discussion, I agree on a learning goal.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-2-2",
+      "dimension": "Coaching",
+      "prompt": "When deadlines are tight, I agree on a learning goal.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-2-3",
+      "dimension": "Coaching",
+      "prompt": "When responsibilities change, I agree on a learning goal.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-4-2-4",
+      "dimension": "Coaching",
+      "prompt": "When reviewing progress, I agree on a learning goal.",
+      "tip": "Ask a colleague what support would help.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-0-0",
+      "dimension": "Change",
+      "prompt": "When starting a project, I explain the reason for a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-0-1",
+      "dimension": "Change",
+      "prompt": "During a routine team discussion, I explain the reason for a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-0-2",
+      "dimension": "Change",
+      "prompt": "When deadlines are tight, I explain the reason for a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-0-3",
+      "dimension": "Change",
+      "prompt": "When responsibilities change, I explain the reason for a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-0-4",
+      "dimension": "Change",
+      "prompt": "When reviewing progress, I explain the reason for a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-1-0",
+      "dimension": "Change",
+      "prompt": "When starting a project, I invite concerns about a new process.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-1-1",
+      "dimension": "Change",
+      "prompt": "During a routine team discussion, I invite concerns about a new process.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-1-2",
+      "dimension": "Change",
+      "prompt": "When deadlines are tight, I invite concerns about a new process.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-1-3",
+      "dimension": "Change",
+      "prompt": "When responsibilities change, I invite concerns about a new process.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-1-4",
+      "dimension": "Change",
+      "prompt": "When reviewing progress, I invite concerns about a new process.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-2-0",
+      "dimension": "Change",
+      "prompt": "When starting a project, I review the effects of a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-2-1",
+      "dimension": "Change",
+      "prompt": "During a routine team discussion, I review the effects of a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-2-2",
+      "dimension": "Change",
+      "prompt": "When deadlines are tight, I review the effects of a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-2-3",
+      "dimension": "Change",
+      "prompt": "When responsibilities change, I review the effects of a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-5-2-4",
+      "dimension": "Change",
+      "prompt": "When reviewing progress, I review the effects of a change.",
+      "tip": "Identify one concern and a response.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-0-0",
+      "dimension": "Conflict",
+      "prompt": "When starting a project, I clarify competing interests.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-0-1",
+      "dimension": "Conflict",
+      "prompt": "During a routine team discussion, I clarify competing interests.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-0-2",
+      "dimension": "Conflict",
+      "prompt": "When deadlines are tight, I clarify competing interests.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-0-3",
+      "dimension": "Conflict",
+      "prompt": "When responsibilities change, I clarify competing interests.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-0-4",
+      "dimension": "Conflict",
+      "prompt": "When reviewing progress, I clarify competing interests.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-1-0",
+      "dimension": "Conflict",
+      "prompt": "When starting a project, I separate the issue from the person.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-1-1",
+      "dimension": "Conflict",
+      "prompt": "During a routine team discussion, I separate the issue from the person.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-1-2",
+      "dimension": "Conflict",
+      "prompt": "When deadlines are tight, I separate the issue from the person.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-1-3",
+      "dimension": "Conflict",
+      "prompt": "When responsibilities change, I separate the issue from the person.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-1-4",
+      "dimension": "Conflict",
+      "prompt": "When reviewing progress, I separate the issue from the person.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-2-0",
+      "dimension": "Conflict",
+      "prompt": "When starting a project, I agree on a next step with those involved.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-2-1",
+      "dimension": "Conflict",
+      "prompt": "During a routine team discussion, I agree on a next step with those involved.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-2-2",
+      "dimension": "Conflict",
+      "prompt": "When deadlines are tight, I agree on a next step with those involved.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-2-3",
+      "dimension": "Conflict",
+      "prompt": "When responsibilities change, I agree on a next step with those involved.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-6-2-4",
+      "dimension": "Conflict",
+      "prompt": "When reviewing progress, I agree on a next step with those involved.",
+      "tip": "Identify shared interests in a disagreement.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-0-0",
+      "dimension": "Ethics",
+      "prompt": "When starting a project, I disclose a relevant conflict of interest.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-0-1",
+      "dimension": "Ethics",
+      "prompt": "During a routine team discussion, I disclose a relevant conflict of interest.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-0-2",
+      "dimension": "Ethics",
+      "prompt": "When deadlines are tight, I disclose a relevant conflict of interest.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-0-3",
+      "dimension": "Ethics",
+      "prompt": "When responsibilities change, I disclose a relevant conflict of interest.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-0-4",
+      "dimension": "Ethics",
+      "prompt": "When reviewing progress, I disclose a relevant conflict of interest.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-1-0",
+      "dimension": "Ethics",
+      "prompt": "When starting a project, I raise concerns about unfair treatment.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-1-1",
+      "dimension": "Ethics",
+      "prompt": "During a routine team discussion, I raise concerns about unfair treatment.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-1-2",
+      "dimension": "Ethics",
+      "prompt": "When deadlines are tight, I raise concerns about unfair treatment.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-1-3",
+      "dimension": "Ethics",
+      "prompt": "When responsibilities change, I raise concerns about unfair treatment.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-1-4",
+      "dimension": "Ethics",
+      "prompt": "When reviewing progress, I raise concerns about unfair treatment.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-2-0",
+      "dimension": "Ethics",
+      "prompt": "When starting a project, I consider who might be adversely affected.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-2-1",
+      "dimension": "Ethics",
+      "prompt": "During a routine team discussion, I consider who might be adversely affected.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-2-2",
+      "dimension": "Ethics",
+      "prompt": "When deadlines are tight, I consider who might be adversely affected.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-2-3",
+      "dimension": "Ethics",
+      "prompt": "When responsibilities change, I consider who might be adversely affected.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-7-2-4",
+      "dimension": "Ethics",
+      "prompt": "When reviewing progress, I consider who might be adversely affected.",
+      "tip": "Identify affected stakeholders before a decision.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-0-0",
+      "dimension": "Team development",
+      "prompt": "When starting a project, I recognise contributions.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-0-1",
+      "dimension": "Team development",
+      "prompt": "During a routine team discussion, I recognise contributions.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-0-2",
+      "dimension": "Team development",
+      "prompt": "When deadlines are tight, I recognise contributions.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-0-3",
+      "dimension": "Team development",
+      "prompt": "When responsibilities change, I recognise contributions.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-0-4",
+      "dimension": "Team development",
+      "prompt": "When reviewing progress, I recognise contributions.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-1-0",
+      "dimension": "Team development",
+      "prompt": "When starting a project, I create opportunities to learn.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-1-1",
+      "dimension": "Team development",
+      "prompt": "During a routine team discussion, I create opportunities to learn.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-1-2",
+      "dimension": "Team development",
+      "prompt": "When deadlines are tight, I create opportunities to learn.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-1-3",
+      "dimension": "Team development",
+      "prompt": "When responsibilities change, I create opportunities to learn.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-1-4",
+      "dimension": "Team development",
+      "prompt": "When reviewing progress, I create opportunities to learn.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-2-0",
+      "dimension": "Team development",
+      "prompt": "When starting a project, I invite quieter participants to contribute.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-2-1",
+      "dimension": "Team development",
+      "prompt": "During a routine team discussion, I invite quieter participants to contribute.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-2-2",
+      "dimension": "Team development",
+      "prompt": "When deadlines are tight, I invite quieter participants to contribute.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-2-3",
+      "dimension": "Team development",
+      "prompt": "When responsibilities change, I invite quieter participants to contribute.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-8-2-4",
+      "dimension": "Team development",
+      "prompt": "When reviewing progress, I invite quieter participants to contribute.",
+      "tip": "Invite a contribution from someone who has not spoken.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-0-0",
+      "dimension": "Stakeholders",
+      "prompt": "When starting a project, I clarify stakeholder expectations.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-0-1",
+      "dimension": "Stakeholders",
+      "prompt": "During a routine team discussion, I clarify stakeholder expectations.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-0-2",
+      "dimension": "Stakeholders",
+      "prompt": "When deadlines are tight, I clarify stakeholder expectations.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-0-3",
+      "dimension": "Stakeholders",
+      "prompt": "When responsibilities change, I clarify stakeholder expectations.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-0-4",
+      "dimension": "Stakeholders",
+      "prompt": "When reviewing progress, I clarify stakeholder expectations.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-1-0",
+      "dimension": "Stakeholders",
+      "prompt": "When starting a project, I communicate trade-offs.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-1-1",
+      "dimension": "Stakeholders",
+      "prompt": "During a routine team discussion, I communicate trade-offs.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-1-2",
+      "dimension": "Stakeholders",
+      "prompt": "When deadlines are tight, I communicate trade-offs.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-1-3",
+      "dimension": "Stakeholders",
+      "prompt": "When responsibilities change, I communicate trade-offs.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-1-4",
+      "dimension": "Stakeholders",
+      "prompt": "When reviewing progress, I communicate trade-offs.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-2-0",
+      "dimension": "Stakeholders",
+      "prompt": "When starting a project, I check whether agreements remain aligned.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-2-1",
+      "dimension": "Stakeholders",
+      "prompt": "During a routine team discussion, I check whether agreements remain aligned.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-2-2",
+      "dimension": "Stakeholders",
+      "prompt": "When deadlines are tight, I check whether agreements remain aligned.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-2-3",
+      "dimension": "Stakeholders",
+      "prompt": "When responsibilities change, I check whether agreements remain aligned.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    },
+    {
+      "id": "1-9-2-4",
+      "dimension": "Stakeholders",
+      "prompt": "When reviewing progress, I check whether agreements remain aligned.",
+      "tip": "Summarise expectations and confirm them.",
+      "reverse": false
+    }
+  ],
+  "Communication": [
+    {
+      "id": "2-0-0-0",
+      "dimension": "Listening",
+      "prompt": "During a planned discussion, I allow others to finish speaking.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-0-1",
+      "dimension": "Listening",
+      "prompt": "When exchanging information remotely, I allow others to finish speaking.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-0-2",
+      "dimension": "Listening",
+      "prompt": "When time is limited, I allow others to finish speaking.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-0-3",
+      "dimension": "Listening",
+      "prompt": "When discussing an unfamiliar issue, I allow others to finish speaking.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-0-4",
+      "dimension": "Listening",
+      "prompt": "When a misunderstanding occurs, I allow others to finish speaking.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-1-0",
+      "dimension": "Listening",
+      "prompt": "During a planned discussion, I summarise what I heard.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-1-1",
+      "dimension": "Listening",
+      "prompt": "When exchanging information remotely, I summarise what I heard.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-1-2",
+      "dimension": "Listening",
+      "prompt": "When time is limited, I summarise what I heard.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-1-3",
+      "dimension": "Listening",
+      "prompt": "When discussing an unfamiliar issue, I summarise what I heard.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-1-4",
+      "dimension": "Listening",
+      "prompt": "When a misunderstanding occurs, I summarise what I heard.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-2-0",
+      "dimension": "Listening",
+      "prompt": "During a planned discussion, I ask a clarifying question.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-2-1",
+      "dimension": "Listening",
+      "prompt": "When exchanging information remotely, I ask a clarifying question.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-2-2",
+      "dimension": "Listening",
+      "prompt": "When time is limited, I ask a clarifying question.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-2-3",
+      "dimension": "Listening",
+      "prompt": "When discussing an unfamiliar issue, I ask a clarifying question.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-0-2-4",
+      "dimension": "Listening",
+      "prompt": "When a misunderstanding occurs, I ask a clarifying question.",
+      "tip": "Practise paraphrasing before replying.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-0-0",
+      "dimension": "Verbal clarity",
+      "prompt": "During a planned discussion, I state my main point early.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-0-1",
+      "dimension": "Verbal clarity",
+      "prompt": "When exchanging information remotely, I state my main point early.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-0-2",
+      "dimension": "Verbal clarity",
+      "prompt": "When time is limited, I state my main point early.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-0-3",
+      "dimension": "Verbal clarity",
+      "prompt": "When discussing an unfamiliar issue, I state my main point early.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-0-4",
+      "dimension": "Verbal clarity",
+      "prompt": "When a misunderstanding occurs, I state my main point early.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-1-0",
+      "dimension": "Verbal clarity",
+      "prompt": "During a planned discussion, I use concrete examples.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-1-1",
+      "dimension": "Verbal clarity",
+      "prompt": "When exchanging information remotely, I use concrete examples.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-1-2",
+      "dimension": "Verbal clarity",
+      "prompt": "When time is limited, I use concrete examples.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-1-3",
+      "dimension": "Verbal clarity",
+      "prompt": "When discussing an unfamiliar issue, I use concrete examples.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-1-4",
+      "dimension": "Verbal clarity",
+      "prompt": "When a misunderstanding occurs, I use concrete examples.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-2-0",
+      "dimension": "Verbal clarity",
+      "prompt": "During a planned discussion, I explain unfamiliar terms.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-2-1",
+      "dimension": "Verbal clarity",
+      "prompt": "When exchanging information remotely, I explain unfamiliar terms.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-2-2",
+      "dimension": "Verbal clarity",
+      "prompt": "When time is limited, I explain unfamiliar terms.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-2-3",
+      "dimension": "Verbal clarity",
+      "prompt": "When discussing an unfamiliar issue, I explain unfamiliar terms.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-1-2-4",
+      "dimension": "Verbal clarity",
+      "prompt": "When a misunderstanding occurs, I explain unfamiliar terms.",
+      "tip": "Practise a one-minute explanation.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-0-0",
+      "dimension": "Writing",
+      "prompt": "During a planned discussion, I organise written messages logically.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-0-1",
+      "dimension": "Writing",
+      "prompt": "When exchanging information remotely, I organise written messages logically.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-0-2",
+      "dimension": "Writing",
+      "prompt": "When time is limited, I organise written messages logically.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-0-3",
+      "dimension": "Writing",
+      "prompt": "When discussing an unfamiliar issue, I organise written messages logically.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-0-4",
+      "dimension": "Writing",
+      "prompt": "When a misunderstanding occurs, I organise written messages logically.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-1-0",
+      "dimension": "Writing",
+      "prompt": "During a planned discussion, I state the requested action.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-1-1",
+      "dimension": "Writing",
+      "prompt": "When exchanging information remotely, I state the requested action.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-1-2",
+      "dimension": "Writing",
+      "prompt": "When time is limited, I state the requested action.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-1-3",
+      "dimension": "Writing",
+      "prompt": "When discussing an unfamiliar issue, I state the requested action.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-1-4",
+      "dimension": "Writing",
+      "prompt": "When a misunderstanding occurs, I state the requested action.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-2-0",
+      "dimension": "Writing",
+      "prompt": "During a planned discussion, I review wording for ambiguity.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-2-1",
+      "dimension": "Writing",
+      "prompt": "When exchanging information remotely, I review wording for ambiguity.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-2-2",
+      "dimension": "Writing",
+      "prompt": "When time is limited, I review wording for ambiguity.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-2-3",
+      "dimension": "Writing",
+      "prompt": "When discussing an unfamiliar issue, I review wording for ambiguity.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-2-2-4",
+      "dimension": "Writing",
+      "prompt": "When a misunderstanding occurs, I review wording for ambiguity.",
+      "tip": "Rewrite a message with a clear next step.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-0-0",
+      "dimension": "Assertiveness",
+      "prompt": "During a planned discussion, I express my needs respectfully.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-0-1",
+      "dimension": "Assertiveness",
+      "prompt": "When exchanging information remotely, I express my needs respectfully.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-0-2",
+      "dimension": "Assertiveness",
+      "prompt": "When time is limited, I express my needs respectfully.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-0-3",
+      "dimension": "Assertiveness",
+      "prompt": "When discussing an unfamiliar issue, I express my needs respectfully.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-0-4",
+      "dimension": "Assertiveness",
+      "prompt": "When a misunderstanding occurs, I express my needs respectfully.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-1-0",
+      "dimension": "Assertiveness",
+      "prompt": "During a planned discussion, I state a boundary clearly.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-1-1",
+      "dimension": "Assertiveness",
+      "prompt": "When exchanging information remotely, I state a boundary clearly.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-1-2",
+      "dimension": "Assertiveness",
+      "prompt": "When time is limited, I state a boundary clearly.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-1-3",
+      "dimension": "Assertiveness",
+      "prompt": "When discussing an unfamiliar issue, I state a boundary clearly.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-1-4",
+      "dimension": "Assertiveness",
+      "prompt": "When a misunderstanding occurs, I state a boundary clearly.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-2-0",
+      "dimension": "Assertiveness",
+      "prompt": "During a planned discussion, I disagree without personal criticism.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-2-1",
+      "dimension": "Assertiveness",
+      "prompt": "When exchanging information remotely, I disagree without personal criticism.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-2-2",
+      "dimension": "Assertiveness",
+      "prompt": "When time is limited, I disagree without personal criticism.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-2-3",
+      "dimension": "Assertiveness",
+      "prompt": "When discussing an unfamiliar issue, I disagree without personal criticism.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-3-2-4",
+      "dimension": "Assertiveness",
+      "prompt": "When a misunderstanding occurs, I disagree without personal criticism.",
+      "tip": "Practise a respectful boundary statement.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-0-0",
+      "dimension": "Presentation",
+      "prompt": "During a planned discussion, I adapt explanations to the audience.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-0-1",
+      "dimension": "Presentation",
+      "prompt": "When exchanging information remotely, I adapt explanations to the audience.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-0-2",
+      "dimension": "Presentation",
+      "prompt": "When time is limited, I adapt explanations to the audience.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-0-3",
+      "dimension": "Presentation",
+      "prompt": "When discussing an unfamiliar issue, I adapt explanations to the audience.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-0-4",
+      "dimension": "Presentation",
+      "prompt": "When a misunderstanding occurs, I adapt explanations to the audience.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-1-0",
+      "dimension": "Presentation",
+      "prompt": "During a planned discussion, I use a clear opening and conclusion.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-1-1",
+      "dimension": "Presentation",
+      "prompt": "When exchanging information remotely, I use a clear opening and conclusion.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-1-2",
+      "dimension": "Presentation",
+      "prompt": "When time is limited, I use a clear opening and conclusion.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-1-3",
+      "dimension": "Presentation",
+      "prompt": "When discussing an unfamiliar issue, I use a clear opening and conclusion.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-1-4",
+      "dimension": "Presentation",
+      "prompt": "When a misunderstanding occurs, I use a clear opening and conclusion.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-2-0",
+      "dimension": "Presentation",
+      "prompt": "During a planned discussion, I check audience understanding.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-2-1",
+      "dimension": "Presentation",
+      "prompt": "When exchanging information remotely, I check audience understanding.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-2-2",
+      "dimension": "Presentation",
+      "prompt": "When time is limited, I check audience understanding.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-2-3",
+      "dimension": "Presentation",
+      "prompt": "When discussing an unfamiliar issue, I check audience understanding.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-4-2-4",
+      "dimension": "Presentation",
+      "prompt": "When a misunderstanding occurs, I check audience understanding.",
+      "tip": "Record a short practice presentation.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-0-0",
+      "dimension": "Feedback",
+      "prompt": "During a planned discussion, I describe observable actions.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-0-1",
+      "dimension": "Feedback",
+      "prompt": "When exchanging information remotely, I describe observable actions.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-0-2",
+      "dimension": "Feedback",
+      "prompt": "When time is limited, I describe observable actions.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-0-3",
+      "dimension": "Feedback",
+      "prompt": "When discussing an unfamiliar issue, I describe observable actions.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-0-4",
+      "dimension": "Feedback",
+      "prompt": "When a misunderstanding occurs, I describe observable actions.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-1-0",
+      "dimension": "Feedback",
+      "prompt": "During a planned discussion, I explain the impact of an action.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-1-1",
+      "dimension": "Feedback",
+      "prompt": "When exchanging information remotely, I explain the impact of an action.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-1-2",
+      "dimension": "Feedback",
+      "prompt": "When time is limited, I explain the impact of an action.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-1-3",
+      "dimension": "Feedback",
+      "prompt": "When discussing an unfamiliar issue, I explain the impact of an action.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-1-4",
+      "dimension": "Feedback",
+      "prompt": "When a misunderstanding occurs, I explain the impact of an action.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-2-0",
+      "dimension": "Feedback",
+      "prompt": "During a planned discussion, I invite the recipient's perspective.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-2-1",
+      "dimension": "Feedback",
+      "prompt": "When exchanging information remotely, I invite the recipient's perspective.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-2-2",
+      "dimension": "Feedback",
+      "prompt": "When time is limited, I invite the recipient's perspective.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-2-3",
+      "dimension": "Feedback",
+      "prompt": "When discussing an unfamiliar issue, I invite the recipient's perspective.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-5-2-4",
+      "dimension": "Feedback",
+      "prompt": "When a misunderstanding occurs, I invite the recipient's perspective.",
+      "tip": "Use an action-impact example.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-0-0",
+      "dimension": "Negotiation",
+      "prompt": "During a planned discussion, I ask about underlying interests.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-0-1",
+      "dimension": "Negotiation",
+      "prompt": "When exchanging information remotely, I ask about underlying interests.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-0-2",
+      "dimension": "Negotiation",
+      "prompt": "When time is limited, I ask about underlying interests.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-0-3",
+      "dimension": "Negotiation",
+      "prompt": "When discussing an unfamiliar issue, I ask about underlying interests.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-0-4",
+      "dimension": "Negotiation",
+      "prompt": "When a misunderstanding occurs, I ask about underlying interests.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-1-0",
+      "dimension": "Negotiation",
+      "prompt": "During a planned discussion, I identify possible trade-offs.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-1-1",
+      "dimension": "Negotiation",
+      "prompt": "When exchanging information remotely, I identify possible trade-offs.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-1-2",
+      "dimension": "Negotiation",
+      "prompt": "When time is limited, I identify possible trade-offs.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-1-3",
+      "dimension": "Negotiation",
+      "prompt": "When discussing an unfamiliar issue, I identify possible trade-offs.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-1-4",
+      "dimension": "Negotiation",
+      "prompt": "When a misunderstanding occurs, I identify possible trade-offs.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-2-0",
+      "dimension": "Negotiation",
+      "prompt": "During a planned discussion, I confirm agreed terms.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-2-1",
+      "dimension": "Negotiation",
+      "prompt": "When exchanging information remotely, I confirm agreed terms.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-2-2",
+      "dimension": "Negotiation",
+      "prompt": "When time is limited, I confirm agreed terms.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-2-3",
+      "dimension": "Negotiation",
+      "prompt": "When discussing an unfamiliar issue, I confirm agreed terms.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-6-2-4",
+      "dimension": "Negotiation",
+      "prompt": "When a misunderstanding occurs, I confirm agreed terms.",
+      "tip": "Prepare interests and alternatives.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-0-0",
+      "dimension": "Persuasion",
+      "prompt": "During a planned discussion, I support a proposal with evidence.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-0-1",
+      "dimension": "Persuasion",
+      "prompt": "When exchanging information remotely, I support a proposal with evidence.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-0-2",
+      "dimension": "Persuasion",
+      "prompt": "When time is limited, I support a proposal with evidence.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-0-3",
+      "dimension": "Persuasion",
+      "prompt": "When discussing an unfamiliar issue, I support a proposal with evidence.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-0-4",
+      "dimension": "Persuasion",
+      "prompt": "When a misunderstanding occurs, I support a proposal with evidence.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-1-0",
+      "dimension": "Persuasion",
+      "prompt": "During a planned discussion, I address reasonable objections.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-1-1",
+      "dimension": "Persuasion",
+      "prompt": "When exchanging information remotely, I address reasonable objections.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-1-2",
+      "dimension": "Persuasion",
+      "prompt": "When time is limited, I address reasonable objections.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-1-3",
+      "dimension": "Persuasion",
+      "prompt": "When discussing an unfamiliar issue, I address reasonable objections.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-1-4",
+      "dimension": "Persuasion",
+      "prompt": "When a misunderstanding occurs, I address reasonable objections.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-2-0",
+      "dimension": "Persuasion",
+      "prompt": "During a planned discussion, I explain benefits relevant to others.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-2-1",
+      "dimension": "Persuasion",
+      "prompt": "When exchanging information remotely, I explain benefits relevant to others.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-2-2",
+      "dimension": "Persuasion",
+      "prompt": "When time is limited, I explain benefits relevant to others.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-2-3",
+      "dimension": "Persuasion",
+      "prompt": "When discussing an unfamiliar issue, I explain benefits relevant to others.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-7-2-4",
+      "dimension": "Persuasion",
+      "prompt": "When a misunderstanding occurs, I explain benefits relevant to others.",
+      "tip": "List evidence for a proposal.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-0-0",
+      "dimension": "Cross-cultural communication",
+      "prompt": "During a planned discussion, I check assumptions about communication norms.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-0-1",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When exchanging information remotely, I check assumptions about communication norms.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-0-2",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When time is limited, I check assumptions about communication norms.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-0-3",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When discussing an unfamiliar issue, I check assumptions about communication norms.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-0-4",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When a misunderstanding occurs, I check assumptions about communication norms.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-1-0",
+      "dimension": "Cross-cultural communication",
+      "prompt": "During a planned discussion, I ask about unfamiliar expressions.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-1-1",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When exchanging information remotely, I ask about unfamiliar expressions.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-1-2",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When time is limited, I ask about unfamiliar expressions.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-1-3",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When discussing an unfamiliar issue, I ask about unfamiliar expressions.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-1-4",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When a misunderstanding occurs, I ask about unfamiliar expressions.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-2-0",
+      "dimension": "Cross-cultural communication",
+      "prompt": "During a planned discussion, I adapt wording without stereotyping.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-2-1",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When exchanging information remotely, I adapt wording without stereotyping.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-2-2",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When time is limited, I adapt wording without stereotyping.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-2-3",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When discussing an unfamiliar issue, I adapt wording without stereotyping.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-8-2-4",
+      "dimension": "Cross-cultural communication",
+      "prompt": "When a misunderstanding occurs, I adapt wording without stereotyping.",
+      "tip": "Ask about a communication preference.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-0-0",
+      "dimension": "Difficult conversations",
+      "prompt": "During a planned discussion, I prepare the key issue in advance.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-0-1",
+      "dimension": "Difficult conversations",
+      "prompt": "When exchanging information remotely, I prepare the key issue in advance.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-0-2",
+      "dimension": "Difficult conversations",
+      "prompt": "When time is limited, I prepare the key issue in advance.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-0-3",
+      "dimension": "Difficult conversations",
+      "prompt": "When discussing an unfamiliar issue, I prepare the key issue in advance.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-0-4",
+      "dimension": "Difficult conversations",
+      "prompt": "When a misunderstanding occurs, I prepare the key issue in advance.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-1-0",
+      "dimension": "Difficult conversations",
+      "prompt": "During a planned discussion, I acknowledge disagreement respectfully.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-1-1",
+      "dimension": "Difficult conversations",
+      "prompt": "When exchanging information remotely, I acknowledge disagreement respectfully.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-1-2",
+      "dimension": "Difficult conversations",
+      "prompt": "When time is limited, I acknowledge disagreement respectfully.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-1-3",
+      "dimension": "Difficult conversations",
+      "prompt": "When discussing an unfamiliar issue, I acknowledge disagreement respectfully.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-1-4",
+      "dimension": "Difficult conversations",
+      "prompt": "When a misunderstanding occurs, I acknowledge disagreement respectfully.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-2-0",
+      "dimension": "Difficult conversations",
+      "prompt": "During a planned discussion, I confirm a practical next step.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-2-1",
+      "dimension": "Difficult conversations",
+      "prompt": "When exchanging information remotely, I confirm a practical next step.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-2-2",
+      "dimension": "Difficult conversations",
+      "prompt": "When time is limited, I confirm a practical next step.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-2-3",
+      "dimension": "Difficult conversations",
+      "prompt": "When discussing an unfamiliar issue, I confirm a practical next step.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    },
+    {
+      "id": "2-9-2-4",
+      "dimension": "Difficult conversations",
+      "prompt": "When a misunderstanding occurs, I confirm a practical next step.",
+      "tip": "Draft a neutral opening sentence.",
+      "reverse": false
+    }
+  ],
+  "Emotional awareness": [
+    {
+      "id": "3-0-0-0",
+      "dimension": "Self-awareness",
+      "prompt": "During everyday interactions, I name the feeling I am experiencing.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-0-1",
+      "dimension": "Self-awareness",
+      "prompt": "When plans change, I name the feeling I am experiencing.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-0-2",
+      "dimension": "Self-awareness",
+      "prompt": "When I face a disagreement, I name the feeling I am experiencing.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-0-3",
+      "dimension": "Self-awareness",
+      "prompt": "After a demanding day, I name the feeling I am experiencing.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-0-4",
+      "dimension": "Self-awareness",
+      "prompt": "When something unexpected happens, I name the feeling I am experiencing.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-1-0",
+      "dimension": "Self-awareness",
+      "prompt": "During everyday interactions, I notice physical signs of tension.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-1-1",
+      "dimension": "Self-awareness",
+      "prompt": "When plans change, I notice physical signs of tension.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-1-2",
+      "dimension": "Self-awareness",
+      "prompt": "When I face a disagreement, I notice physical signs of tension.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-1-3",
+      "dimension": "Self-awareness",
+      "prompt": "After a demanding day, I notice physical signs of tension.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-1-4",
+      "dimension": "Self-awareness",
+      "prompt": "When something unexpected happens, I notice physical signs of tension.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-2-0",
+      "dimension": "Self-awareness",
+      "prompt": "During everyday interactions, I identify what prompted a feeling.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-2-1",
+      "dimension": "Self-awareness",
+      "prompt": "When plans change, I identify what prompted a feeling.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-2-2",
+      "dimension": "Self-awareness",
+      "prompt": "When I face a disagreement, I identify what prompted a feeling.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-2-3",
+      "dimension": "Self-awareness",
+      "prompt": "After a demanding day, I identify what prompted a feeling.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-2-4",
+      "dimension": "Self-awareness",
+      "prompt": "When something unexpected happens, I identify what prompted a feeling.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-3-0",
+      "dimension": "Self-awareness",
+      "prompt": "During everyday interactions, I distinguish a feeling from an assumption.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-3-1",
+      "dimension": "Self-awareness",
+      "prompt": "When plans change, I distinguish a feeling from an assumption.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-3-2",
+      "dimension": "Self-awareness",
+      "prompt": "When I face a disagreement, I distinguish a feeling from an assumption.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-3-3",
+      "dimension": "Self-awareness",
+      "prompt": "After a demanding day, I distinguish a feeling from an assumption.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-3-4",
+      "dimension": "Self-awareness",
+      "prompt": "When something unexpected happens, I distinguish a feeling from an assumption.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-4-0",
+      "dimension": "Self-awareness",
+      "prompt": "During everyday interactions, I reflect on changes in my mood.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-4-1",
+      "dimension": "Self-awareness",
+      "prompt": "When plans change, I reflect on changes in my mood.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-4-2",
+      "dimension": "Self-awareness",
+      "prompt": "When I face a disagreement, I reflect on changes in my mood.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-4-3",
+      "dimension": "Self-awareness",
+      "prompt": "After a demanding day, I reflect on changes in my mood.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-0-4-4",
+      "dimension": "Self-awareness",
+      "prompt": "When something unexpected happens, I reflect on changes in my mood.",
+      "tip": "Keep a brief feelings journal.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-0-0",
+      "dimension": "Regulation",
+      "prompt": "During everyday interactions, I pause before responding.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-0-1",
+      "dimension": "Regulation",
+      "prompt": "When plans change, I pause before responding.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-0-2",
+      "dimension": "Regulation",
+      "prompt": "When I face a disagreement, I pause before responding.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-0-3",
+      "dimension": "Regulation",
+      "prompt": "After a demanding day, I pause before responding.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-0-4",
+      "dimension": "Regulation",
+      "prompt": "When something unexpected happens, I pause before responding.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-1-0",
+      "dimension": "Regulation",
+      "prompt": "During everyday interactions, I consider a different interpretation.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-1-1",
+      "dimension": "Regulation",
+      "prompt": "When plans change, I consider a different interpretation.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-1-2",
+      "dimension": "Regulation",
+      "prompt": "When I face a disagreement, I consider a different interpretation.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-1-3",
+      "dimension": "Regulation",
+      "prompt": "After a demanding day, I consider a different interpretation.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-1-4",
+      "dimension": "Regulation",
+      "prompt": "When something unexpected happens, I consider a different interpretation.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-2-0",
+      "dimension": "Regulation",
+      "prompt": "During everyday interactions, I choose a constructive response.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-2-1",
+      "dimension": "Regulation",
+      "prompt": "When plans change, I choose a constructive response.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-2-2",
+      "dimension": "Regulation",
+      "prompt": "When I face a disagreement, I choose a constructive response.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-2-3",
+      "dimension": "Regulation",
+      "prompt": "After a demanding day, I choose a constructive response.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-2-4",
+      "dimension": "Regulation",
+      "prompt": "When something unexpected happens, I choose a constructive response.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-3-0",
+      "dimension": "Regulation",
+      "prompt": "During everyday interactions, I take a break when useful.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-3-1",
+      "dimension": "Regulation",
+      "prompt": "When plans change, I take a break when useful.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-3-2",
+      "dimension": "Regulation",
+      "prompt": "When I face a disagreement, I take a break when useful.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-3-3",
+      "dimension": "Regulation",
+      "prompt": "After a demanding day, I take a break when useful.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-3-4",
+      "dimension": "Regulation",
+      "prompt": "When something unexpected happens, I take a break when useful.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-4-0",
+      "dimension": "Regulation",
+      "prompt": "During everyday interactions, I review whether my response helped.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-4-1",
+      "dimension": "Regulation",
+      "prompt": "When plans change, I review whether my response helped.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-4-2",
+      "dimension": "Regulation",
+      "prompt": "When I face a disagreement, I review whether my response helped.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-4-3",
+      "dimension": "Regulation",
+      "prompt": "After a demanding day, I review whether my response helped.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-1-4-4",
+      "dimension": "Regulation",
+      "prompt": "When something unexpected happens, I review whether my response helped.",
+      "tip": "Try a pause and review its effect.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-0-0",
+      "dimension": "Perspective-taking",
+      "prompt": "During everyday interactions, I ask how another person sees the situation.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-0-1",
+      "dimension": "Perspective-taking",
+      "prompt": "When plans change, I ask how another person sees the situation.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-0-2",
+      "dimension": "Perspective-taking",
+      "prompt": "When I face a disagreement, I ask how another person sees the situation.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-0-3",
+      "dimension": "Perspective-taking",
+      "prompt": "After a demanding day, I ask how another person sees the situation.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-0-4",
+      "dimension": "Perspective-taking",
+      "prompt": "When something unexpected happens, I ask how another person sees the situation.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-1-0",
+      "dimension": "Perspective-taking",
+      "prompt": "During everyday interactions, I consider information I may not have.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-1-1",
+      "dimension": "Perspective-taking",
+      "prompt": "When plans change, I consider information I may not have.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-1-2",
+      "dimension": "Perspective-taking",
+      "prompt": "When I face a disagreement, I consider information I may not have.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-1-3",
+      "dimension": "Perspective-taking",
+      "prompt": "After a demanding day, I consider information I may not have.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-1-4",
+      "dimension": "Perspective-taking",
+      "prompt": "When something unexpected happens, I consider information I may not have.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-2-0",
+      "dimension": "Perspective-taking",
+      "prompt": "During everyday interactions, I distinguish my assumptions from facts.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-2-1",
+      "dimension": "Perspective-taking",
+      "prompt": "When plans change, I distinguish my assumptions from facts.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-2-2",
+      "dimension": "Perspective-taking",
+      "prompt": "When I face a disagreement, I distinguish my assumptions from facts.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-2-3",
+      "dimension": "Perspective-taking",
+      "prompt": "After a demanding day, I distinguish my assumptions from facts.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-2-4",
+      "dimension": "Perspective-taking",
+      "prompt": "When something unexpected happens, I distinguish my assumptions from facts.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-3-0",
+      "dimension": "Perspective-taking",
+      "prompt": "During everyday interactions, I recognise differing priorities.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-3-1",
+      "dimension": "Perspective-taking",
+      "prompt": "When plans change, I recognise differing priorities.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-3-2",
+      "dimension": "Perspective-taking",
+      "prompt": "When I face a disagreement, I recognise differing priorities.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-3-3",
+      "dimension": "Perspective-taking",
+      "prompt": "After a demanding day, I recognise differing priorities.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-3-4",
+      "dimension": "Perspective-taking",
+      "prompt": "When something unexpected happens, I recognise differing priorities.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-4-0",
+      "dimension": "Perspective-taking",
+      "prompt": "During everyday interactions, I revise my interpretation after clarification.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-4-1",
+      "dimension": "Perspective-taking",
+      "prompt": "When plans change, I revise my interpretation after clarification.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-4-2",
+      "dimension": "Perspective-taking",
+      "prompt": "When I face a disagreement, I revise my interpretation after clarification.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-4-3",
+      "dimension": "Perspective-taking",
+      "prompt": "After a demanding day, I revise my interpretation after clarification.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-2-4-4",
+      "dimension": "Perspective-taking",
+      "prompt": "When something unexpected happens, I revise my interpretation after clarification.",
+      "tip": "Write two plausible perspectives.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-0-0",
+      "dimension": "Empathy",
+      "prompt": "During everyday interactions, I acknowledge another person's expressed feelings.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-0-1",
+      "dimension": "Empathy",
+      "prompt": "When plans change, I acknowledge another person's expressed feelings.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-0-2",
+      "dimension": "Empathy",
+      "prompt": "When I face a disagreement, I acknowledge another person's expressed feelings.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-0-3",
+      "dimension": "Empathy",
+      "prompt": "After a demanding day, I acknowledge another person's expressed feelings.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-0-4",
+      "dimension": "Empathy",
+      "prompt": "When something unexpected happens, I acknowledge another person's expressed feelings.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-1-0",
+      "dimension": "Empathy",
+      "prompt": "During everyday interactions, I ask what support someone wants.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-1-1",
+      "dimension": "Empathy",
+      "prompt": "When plans change, I ask what support someone wants.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-1-2",
+      "dimension": "Empathy",
+      "prompt": "When I face a disagreement, I ask what support someone wants.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-1-3",
+      "dimension": "Empathy",
+      "prompt": "After a demanding day, I ask what support someone wants.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-1-4",
+      "dimension": "Empathy",
+      "prompt": "When something unexpected happens, I ask what support someone wants.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-2-0",
+      "dimension": "Empathy",
+      "prompt": "During everyday interactions, I listen without immediately offering solutions.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-2-1",
+      "dimension": "Empathy",
+      "prompt": "When plans change, I listen without immediately offering solutions.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-2-2",
+      "dimension": "Empathy",
+      "prompt": "When I face a disagreement, I listen without immediately offering solutions.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-2-3",
+      "dimension": "Empathy",
+      "prompt": "After a demanding day, I listen without immediately offering solutions.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-2-4",
+      "dimension": "Empathy",
+      "prompt": "When something unexpected happens, I listen without immediately offering solutions.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-3-0",
+      "dimension": "Empathy",
+      "prompt": "During everyday interactions, I respect another person's boundaries.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-3-1",
+      "dimension": "Empathy",
+      "prompt": "When plans change, I respect another person's boundaries.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-3-2",
+      "dimension": "Empathy",
+      "prompt": "When I face a disagreement, I respect another person's boundaries.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-3-3",
+      "dimension": "Empathy",
+      "prompt": "After a demanding day, I respect another person's boundaries.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-3-4",
+      "dimension": "Empathy",
+      "prompt": "When something unexpected happens, I respect another person's boundaries.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-4-0",
+      "dimension": "Empathy",
+      "prompt": "During everyday interactions, I respond to concerns without dismissing them.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-4-1",
+      "dimension": "Empathy",
+      "prompt": "When plans change, I respond to concerns without dismissing them.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-4-2",
+      "dimension": "Empathy",
+      "prompt": "When I face a disagreement, I respond to concerns without dismissing them.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-4-3",
+      "dimension": "Empathy",
+      "prompt": "After a demanding day, I respond to concerns without dismissing them.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-3-4-4",
+      "dimension": "Empathy",
+      "prompt": "When something unexpected happens, I respond to concerns without dismissing them.",
+      "tip": "Ask what kind of support is wanted.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-0-0",
+      "dimension": "Pressure",
+      "prompt": "During everyday interactions, I identify what is within my control.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-0-1",
+      "dimension": "Pressure",
+      "prompt": "When plans change, I identify what is within my control.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-0-2",
+      "dimension": "Pressure",
+      "prompt": "When I face a disagreement, I identify what is within my control.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-0-3",
+      "dimension": "Pressure",
+      "prompt": "After a demanding day, I identify what is within my control.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-0-4",
+      "dimension": "Pressure",
+      "prompt": "When something unexpected happens, I identify what is within my control.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-1-0",
+      "dimension": "Pressure",
+      "prompt": "During everyday interactions, I break a demanding task into steps.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-1-1",
+      "dimension": "Pressure",
+      "prompt": "When plans change, I break a demanding task into steps.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-1-2",
+      "dimension": "Pressure",
+      "prompt": "When I face a disagreement, I break a demanding task into steps.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-1-3",
+      "dimension": "Pressure",
+      "prompt": "After a demanding day, I break a demanding task into steps.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-1-4",
+      "dimension": "Pressure",
+      "prompt": "When something unexpected happens, I break a demanding task into steps.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-2-0",
+      "dimension": "Pressure",
+      "prompt": "During everyday interactions, I seek support when appropriate.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-2-1",
+      "dimension": "Pressure",
+      "prompt": "When plans change, I seek support when appropriate.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-2-2",
+      "dimension": "Pressure",
+      "prompt": "When I face a disagreement, I seek support when appropriate.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-2-3",
+      "dimension": "Pressure",
+      "prompt": "After a demanding day, I seek support when appropriate.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-2-4",
+      "dimension": "Pressure",
+      "prompt": "When something unexpected happens, I seek support when appropriate.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-3-0",
+      "dimension": "Pressure",
+      "prompt": "During everyday interactions, I notice when I need a pause.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-3-1",
+      "dimension": "Pressure",
+      "prompt": "When plans change, I notice when I need a pause.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-3-2",
+      "dimension": "Pressure",
+      "prompt": "When I face a disagreement, I notice when I need a pause.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-3-3",
+      "dimension": "Pressure",
+      "prompt": "After a demanding day, I notice when I need a pause.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-3-4",
+      "dimension": "Pressure",
+      "prompt": "When something unexpected happens, I notice when I need a pause.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-4-0",
+      "dimension": "Pressure",
+      "prompt": "During everyday interactions, I review my response after a difficult event.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-4-1",
+      "dimension": "Pressure",
+      "prompt": "When plans change, I review my response after a difficult event.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-4-2",
+      "dimension": "Pressure",
+      "prompt": "When I face a disagreement, I review my response after a difficult event.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-4-3",
+      "dimension": "Pressure",
+      "prompt": "After a demanding day, I review my response after a difficult event.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-4-4-4",
+      "dimension": "Pressure",
+      "prompt": "When something unexpected happens, I review my response after a difficult event.",
+      "tip": "Identify one controllable next step.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-0-0",
+      "dimension": "Relationships",
+      "prompt": "During everyday interactions, I express appreciation.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-0-1",
+      "dimension": "Relationships",
+      "prompt": "When plans change, I express appreciation.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-0-2",
+      "dimension": "Relationships",
+      "prompt": "When I face a disagreement, I express appreciation.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-0-3",
+      "dimension": "Relationships",
+      "prompt": "After a demanding day, I express appreciation.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-0-4",
+      "dimension": "Relationships",
+      "prompt": "When something unexpected happens, I express appreciation.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-1-0",
+      "dimension": "Relationships",
+      "prompt": "During everyday interactions, I repair misunderstandings.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-1-1",
+      "dimension": "Relationships",
+      "prompt": "When plans change, I repair misunderstandings.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-1-2",
+      "dimension": "Relationships",
+      "prompt": "When I face a disagreement, I repair misunderstandings.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-1-3",
+      "dimension": "Relationships",
+      "prompt": "After a demanding day, I repair misunderstandings.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-1-4",
+      "dimension": "Relationships",
+      "prompt": "When something unexpected happens, I repair misunderstandings.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-2-0",
+      "dimension": "Relationships",
+      "prompt": "During everyday interactions, I communicate my needs respectfully.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-2-1",
+      "dimension": "Relationships",
+      "prompt": "When plans change, I communicate my needs respectfully.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-2-2",
+      "dimension": "Relationships",
+      "prompt": "When I face a disagreement, I communicate my needs respectfully.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-2-3",
+      "dimension": "Relationships",
+      "prompt": "After a demanding day, I communicate my needs respectfully.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-2-4",
+      "dimension": "Relationships",
+      "prompt": "When something unexpected happens, I communicate my needs respectfully.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-3-0",
+      "dimension": "Relationships",
+      "prompt": "During everyday interactions, I check whether a concern has been resolved.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-3-1",
+      "dimension": "Relationships",
+      "prompt": "When plans change, I check whether a concern has been resolved.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-3-2",
+      "dimension": "Relationships",
+      "prompt": "When I face a disagreement, I check whether a concern has been resolved.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-3-3",
+      "dimension": "Relationships",
+      "prompt": "After a demanding day, I check whether a concern has been resolved.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-3-4",
+      "dimension": "Relationships",
+      "prompt": "When something unexpected happens, I check whether a concern has been resolved.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-4-0",
+      "dimension": "Relationships",
+      "prompt": "During everyday interactions, I honour agreed boundaries.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-4-1",
+      "dimension": "Relationships",
+      "prompt": "When plans change, I honour agreed boundaries.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-4-2",
+      "dimension": "Relationships",
+      "prompt": "When I face a disagreement, I honour agreed boundaries.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-4-3",
+      "dimension": "Relationships",
+      "prompt": "After a demanding day, I honour agreed boundaries.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    },
+    {
+      "id": "3-5-4-4",
+      "dimension": "Relationships",
+      "prompt": "When something unexpected happens, I honour agreed boundaries.",
+      "tip": "Choose one relationship habit to practise.",
+      "reverse": false
+    }
+  ]
+}
