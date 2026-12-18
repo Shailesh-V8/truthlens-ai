@@ -16,9 +16,10 @@ Technical status as of 18 December 2026:
 - [x] Proposed legal publisher and intended owner designated by user: VionData Partners Pte Ltd, Singapore (19 December 2026)
 - [ ] Verify ACRA profile, legal spelling, UEN, registered office, corporate authority and relevant business activities; obtain internal approvals
 - [ ] Complete rights-chain review and signed assignments/licences where needed; verify corporate control of repository, developer accounts and signing keys
-- [ ] Confirm existing DPO or formally designate one; publish monitored business contact, approve data flow, retention, rights and breach processes
+- [x] Owner approved a proposed common product contact: support@viondatapartners.com
+- [ ] Confirm existing DPO or formally designate one; verify the proposed mailbox is delivered to and monitored by authorised staff, with confidential routing to DPO/security lead; publish appropriate business contact, approve data flow, retention, rights and breach processes
 - [ ] Confirm jurisdiction, contact and effective date; approve final privacy policy and terms with legal reviewer; assess launch territories
-- [ ] **BRAND HOLD:** exact/similar existing BehavIQ commercial products found; select a distinct working name or obtain documented legal clearance, then check trade marks and package/store identifiers (TRADEMARK_REVIEW.md). No public promotion under disputed name pending clearance.
+- [ ] **BRAND HOLD:** exact/similar existing BehavIQ commercial products found; Viontive recommended after preliminary public screening; owner selection and formal similar-mark clearance remain pending, then check package/store identifiers (TRADEMARK_REVIEW.md). No public promotion under disputed name pending clearance.
 - [ ] Original content expert review, cognitive interviews, pilot and independent validation before claims
 - [ ] Approve and publish privacy notice, terms, final license notices; confirm compliance in relevant countries
 - [ ] Check repository visibility and contributor rights; no assumption public content can be reclaimed
@@ -28,3 +29,5 @@ AdMob and Google Play Console excluded per owner instruction. Future integration
 
 
 Ownership/compliance review 19 December 2026: documentation revised; proposed publisher confirmed by user, not an executed title transfer. Repository remains public. No regulator filing, trademark application, account transfer, name change or additional paid service was authorised or performed. Prior dependency and security findings remain open; no code changes in this revision.
+
+Contact and naming review, 19 December 2026: draft contact standardised to support@viondatapartners.com and displayed in the development-build Privacy screen; no production build/device verification; no mailbox configuration or verification, DPO appointment, product rename, trademark filing, purchase, or platform change performed.

@@ -4,7 +4,7 @@ Proposed entity: VionData Partners Pte Ltd. Preliminary compliance design, not f
 ## PDPA readiness
 | Obligation / control | Current evidence | Required before release |
 |---|---|---|
-| Accountability (including DPO) | Draft policies; no confirmed DPO for this review | Confirm existing designation or appoint, record responsibilities, publish accessible business contact and complaint route, obtain sign-off |
+| Accountability (including DPO) | Draft policies; no confirmed DPO for this review | Confirm existing designation or appoint, record responsibilities, verify support@viondatapartners.com as monitored business contact and complaint route, obtain sign-off |
 | Notification / consent / purpose limitation | Optional camera flow and locally processed reflection design; microphone blocked | Test notice before permissions, revocation, accessibility; document purposes for app and support records; identify lawful basis/exception where relevant |
 | Access / correction / withdrawal | Session clearing available; local data not remotely retrievable | Establish rights-request process for company-held data, proportionate identity checks, exceptions and response times; explain local controls |
 | Accuracy | Descriptive self-report only | Validate wording, limits, feedback and reports; no high-stakes claims |
@@ -21,7 +21,7 @@ Singapore PDPC requires an organisation to designate at least one individual res
 - Obtain effective data-protection and consumer terms approval; identify any third-party processors and document signed contracts. For planned regional/global rollout, obtain a country-specific privacy/consumer legal assessment (e.g. GDPR where applicable, India DPDP Act and applicable phased rules, other local laws).
 - Obtain independent scientific review before any psychometric claims. Existing assessment scores must remain clearly descriptive.
 - The prior 28 npm review flags, 48 notice gaps and 22 security findings are outstanding; inspect actual shipped native artifacts. Model licenses not approved. No new dependency changes or build testing in this documentation review.
-- Trademark search found an identical-name app in a related market; mark no-release until distinct brand/clearance approved.
+- Trademark search found an identical-name app in a related market; mark no-release until distinct brand/clearance approved. Preliminary Vion-based shortlist now documented in TRADEMARK_REVIEW.md; no registry clearance.
 - No paid services, advertising, regulatory filing or account ownership changes in this review.
 
 Sources (official): 
@@ -29,3 +29,5 @@ Sources (official):
 - PDPC data protection obligations: https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Resource-for-Organisation/Data-Protection-Obligations-under-the-PDPA.pdf
 - PDPC advisory guidelines: https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Advisory-Guidelines/AG-on-Key-Concepts/Advisory-Guidelines-on-Key-Concepts-in-the-PDPA-1-Oct-2021.pdf
 - Data protection by design: https://www.pdpc.gov.sg/
+
+The owner approved support@viondatapartners.com as the proposed common contact for support, privacy requests and initial security reports. A shared mailbox does not establish that a DPO is designated; verify the existing appointment or formally designate one, test mailbox delivery and access, and approve a confidential escalation process before publication.
