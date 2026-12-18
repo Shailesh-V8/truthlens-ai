@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {isAllowed,inventory,buildSBOM}=require('./check-licenses.cjs');
+assert.equal(isAllowed('MIT'),true);
+assert.equal(isAllowed('(MIT OR CC0-1.0)'),true);
+for(const s of [null,'','GPL-3.0','GPL-2.0','AGPL-3.0','MPL-2.0','CC-BY-NC-4.0','SEE LICENSE IN LICENSE','(BSD-3-Clause OR GPL-2.0)','MIT OR unknown','(MIT)'])assert.equal(isAllowed(s),false,String(s));
+const p={name:'test',version:'1',lockfileVersion:3,packages:{'':{},'node_modules/a':{version:'1.0.0',license:'MIT',integrity:'sha512-abc',resolved:'https://registry.npmjs.org/a/-/a-1.0.0.tgz'},'node_modules/b':{version:'1.0.0',license:'MIT'}}};
+const rows=inventory(p);assert.equal(rows[0].status,'preliminary-allowed');assert.equal(rows[1].status,'review-required');
+assert.equal(buildSBOM(p,rows,'hash').components.length,2);
+console.log('Compliance scanner unit checks passed');

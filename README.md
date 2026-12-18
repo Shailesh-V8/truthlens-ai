@@ -1,7 +1,4 @@
 # BehavIQ
-Android-first, free communication observation app. No deception verdicts: facial motion, voice and posture cannot establish dishonesty.
-Initial prototype: local camera preview, audio recording and manual statement comparison. No ads, cloud uploads or account requirements.
-Run npm install, npx expo start. Use a physical Android device for camera/audio. Build with EAS after account authentication.
-Production gates: native landmark and acoustic measurement, multilingual transcription, privacy review, device tests, dependency verification, signed build. AdMob and Play Console excluded.
+Android-first free personal-development prototype. 600 draft self-reflection prompts across personality, leadership, communication, emotional awareness; balanced selection and descriptive reports. Camera preview only, voice recording disabled pending safe deletion. No deception, diagnostic, or employment-selection claims. No ads, cloud AI, or account in current app code.
 
-Repositioned as a personal development app. Planned modules: personality self-reflection, communication practice, leadership scenarios, emotional awareness, and growth tracking. Not a validated psychometric or hiring assessment.
+Install locked dependencies: npm ci --ignore-scripts. Run npm test and npm run compliance:check -- --notices (currently fails on review-required entries). Regenerate SBOM only when dependencies change: npm run compliance:inventory. Run npx expo start for development; device testing required. Do not release without RELEASE_COMPLIANCE.md clearance. See OPEN_SOURCE_REGISTER.md, MODEL_LICENSE_REGISTER.md, CONTENT_PROVENANCE.md, THIRD_PARTY_NOTICES.md, PRIVACY_POLICY.md, TERMS_OF_USE.md, DATA_RETENTION_POLICY.md, SECURITY.md and OFFLINE_FIRST_PLAN.md. No third-party/commercial assessment questions intentionally reproduced; not validated.

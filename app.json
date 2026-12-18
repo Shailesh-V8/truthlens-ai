@@ -5,7 +5,11 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "android": {
-      "package": "com.behaviq.app"
+      "package": "com.behaviq.app",
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "plugins": [
       [
@@ -13,12 +17,6 @@
         {
           "cameraPermission": "Allow BehavIQ to preview your camera with consent.",
           "recordAudioAndroid": false
-        }
-      ],
-      [
-        "expo-audio",
-        {
-          "microphonePermission": "Allow BehavIQ to record audio with consent."
         }
       ]
     ]

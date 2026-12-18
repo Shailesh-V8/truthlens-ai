@@ -1,0 +1,8 @@
+# Offline-first technology plan
+1. Current: local bundled questionnaire content, balanced selection, deterministic score and local state. Four modules work without paid APIs at code level; validate on a real device. Camera self-preview only; voice disabled for privacy review.
+2. Content: original leadership/negotiation scenarios, daily challenges, interview coaching, and descriptive reports; rule-based exercises before cloud AI. Keep no external content feeds.
+3. Persistence: evaluate an exact SQLite adapter after license review. Store minimal local summaries opt-in, expose delete/export, backup excluded, no identity mapping. Design migration and corruption handling.
+4. Voice: choose one offline model/runtime after benchmarking low-memory Android devices and exact weight review. Record only after consent; user can stop and delete immediately; no background recordings. Measure pace and pauses only, respect language/accent and accessibility. Do not infer emotions or honesty.
+5. Motion: evaluate MediaPipe native Android tasks via compatible Expo development build; no raw frame persistence. Verify runtime/model licenses; report observable movements only. No biometric identification or facial personality scoring.
+6. Translation: verify original-content translations with local reviewers; evaluate i18next only if useful. Use custom report components until dependency need is established.
+7. Do not add OpenCV, multiple speech engines, ONNX, LiteRT or ECharts merely because they are available. Each dependency needs technical necessity, exact versions, software/model rights, notices, privacy and security review. No paid API calls or hosting by default; AdMob/Play Console excluded.

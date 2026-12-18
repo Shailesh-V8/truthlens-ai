@@ -3,3 +3,9 @@ node_modules/
 .env*
 *.jks
 *.keystore
+compliance-output/
+compliance-run.log
+expo-config.log
+npm-audit.json
+npm-audit.err
+dist/

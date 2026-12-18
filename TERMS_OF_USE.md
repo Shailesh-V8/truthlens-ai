@@ -1,0 +1,6 @@
+# BehavIQ terms of use — draft
+Publisher, contact, jurisdiction, effective date and dispute provisions must be confirmed before release. Subject to mandatory consumer rights. Do not publish as final without counsel/owner review.
+
+BehavIQ is a free voluntary personal-development and practice application for adults. It provides descriptive self-report feedback and learning activities. It is not a psychology diagnosis, certified psychometric instrument, lie detector, intelligence test, employment selection tool, or professional medical/legal advice. Do not use outcomes to rank or make consequential decisions about other people. Use only your own data unless all participants voluntarily consent to the specific activity. No secret recording, biometric identification, harassment or discrimination. Users may decline permissions and use questionnaire modules.
+
+No subscription, payment or mandatory paid features in the current scope. Advertising is not integrated; any future advertising must be disclosed. The original application materials remain subject to applicable rights; do not reproduce protected content without permission. Third-party components retain their own license conditions. This draft does not exclude liability or rights that cannot be excluded by law.

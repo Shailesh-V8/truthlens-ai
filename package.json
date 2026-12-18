@@ -5,13 +5,15 @@
   "main": "expo/AppEntry",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android"
+    "android": "expo start --android",
+    "test": "node assessment-engine.test.js && node scripts/compliance.test.cjs",
+    "compliance:check": "node scripts/check-licenses.cjs",
+    "compliance:inventory": "node scripts/check-licenses.cjs --inventory"
   },
   "dependencies": {
     "expo": "~54.0.0",
     "react": "19.1.0",
     "react-native": "0.81.5",
-    "expo-camera": "~17.0.0",
-    "expo-audio": "~1.0.0"
+    "expo-camera": "~17.0.0"
   }
 }
