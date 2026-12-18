@@ -4,7 +4,9 @@ Technical status as of 18 December 2026:
 - [x] Assessment and scanner unit tests passed locally
 - [x] Add automated conservative npm license gate
 - [x] Disable unsafe prototype recording and configure microphone permission block, Android backup disablement
-- [ ] Verify GitHub workflow execution and make check required for release (no paid service activation)
+- [x] Verify GitHub workflow execution (test suites passed, licence gate intentionally failed)
+- [x] Android JavaScript bundle exported via Metro (not an APK)
+- [ ] Make compliance check required for release/branch protection; no paid service activation
 - [ ] Resolve 28 npm license/provenance review flags; reconcile actual shipped dependencies
 - [ ] Complete 48 installed-package notice gaps and any skipped platform paths; include exact full notices
 - [ ] Inventory Gradle/Maven, native binaries, fonts, assets, model files and review their rights

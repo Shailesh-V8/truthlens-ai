@@ -101,3 +101,6 @@ Scope: npm dependency lockfile; not an APK inventory. No legal verification or p
 Assessment test, scanner unit tests and JSX syntax parse passed. License gate failed (expected). npm ci completed with scripts disabled. Full native build and app behaviour unverified.
 
 Local npm audit --omit=dev (registry results): 22 dependency findings, 19 moderate and 3 high, no critical. These counts include transitive affected packages and are not evidence of exploitability on device. Review each advisory and patch with Expo compatibility tests before release.
+
+## Verification after commit
+GitHub Actions run https://github.com/Shailesh-V8/truthlens-ai/actions/runs/50274016755: dependency installation and both test suites succeeded; final license step failed as expected. Local Expo public config resolved camera permission, RECORD_AUDIO blocked and allowBackup false. Metro Android export succeeded: 576 modules, 1.82 MB Hermes JavaScript bundle. This is not an APK/AAB or native device test. High npm audit findings: image-size, postcss and tar; investigate compatible patches and native exposure, not automatic major downgrade. No paid services activated.
