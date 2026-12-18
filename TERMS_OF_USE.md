@@ -1,6 +1,21 @@
-# BehavIQ terms of use — draft
-Publisher, contact, jurisdiction, effective date and dispute provisions must be confirmed before release. Subject to mandatory consumer rights. Do not publish as final without counsel/owner review.
+# BehavIQ terms of use — DRAFT / not for publication
+Draft revision: 19 December 2026. Effective date: [to be set on approval].
+Proposed publisher and intended owner: **VionData Partners Pte Ltd, Singapore**. BehavIQ is an internal working title pending trademark clearance. Verify the registered legal spelling, UEN, address, authorised representative, and contact before publication. This draft is not an assignment of intellectual property and is not final contractual approval.
 
-BehavIQ is a free voluntary personal-development and practice application for adults. It provides descriptive self-report feedback and learning activities. It is not a psychology diagnosis, certified psychometric instrument, lie detector, intelligence test, employment selection tool, or professional medical/legal advice. Do not use outcomes to rank or make consequential decisions about other people. Use only your own data unless all participants voluntarily consent to the specific activity. No secret recording, biometric identification, harassment or discrimination. Users may decline permissions and use questionnaire modules.
+## Service and eligibility
+The proposed product is a free voluntary personal-development and practice application for adults aged 18 or older. It provides descriptive self-report feedback and learning activities. The questions are developmental drafts, not independently validated psychological measures. The application is not a diagnosis, certified psychometric instrument, lie detector, intelligence test, employment selection tool, or substitute for professional advice. It must not be used to rank, select or make consequential decisions about another person.
 
-No subscription, payment or mandatory paid features in the current scope. Advertising is not integrated; any future advertising must be disclosed. The original application materials remain subject to applicable rights; do not reproduce protected content without permission. Third-party components retain their own license conditions. This draft does not exclude liability or rights that cannot be excluded by law.
+## Acceptable use
+Use the application for your own voluntary learning. No covert recordings, biometric identification, assessing another person without informed permission, harassment, discriminatory profiling or high-stakes decisions. Camera access is optional; the current prototype provides preview only. Microphone recording is disabled. You can decline permissions and use questionnaire modules. Do not enter confidential third-party content or sensitive information about other people.
+
+## Pricing and future advertising
+No subscription, payment or mandatory paid features in the current scope. Advertising is not integrated; any future changes must be disclosed and reviewed for privacy and consumer-law compliance before activation. Neither assessment answers nor biometric information may be used for advertising profiles.
+
+## Intellectual property
+VionData Partners Pte Ltd is the intended corporate rights holder for BehavIQ-specific original materials, subject to verified ownership and executed assignments where required. Copyright and other rights in third-party material remain with their respective owners; their applicable licenses are preserved. The intended user licence upon commercial release is a limited non-exclusive permission for personal lawful use of the application, subject to these terms and mandatory law. Do not reproduce protected proprietary content without permission. No ownership claim is made over general behavioural science concepts or AI-generated material in which rights do not subsist. No trademark registration is claimed.
+
+## Privacy and limitations
+See the separately approved privacy notice for actual data handling. Current reports reflect self-reported answers and are not guarantees of accuracy, reliability, outcomes or future performance. Do not rely on them for medical, employment, insurance, legal or other consequential decisions. Nothing in these terms excludes liability or rights that cannot lawfully be excluded.
+
+## Governing law and disputes (proposed; counsel review required)
+The proposed governing law is Singapore law, with non-exclusive jurisdiction of Singapore courts, without restricting any mandatory consumer protections or rights to seek relief in a user's home jurisdiction. Provide a company contact and an accessible complaint process before launch. Confirm the terms, consumer obligations and jurisdiction wording with counsel in distribution countries. Do not publish until approved.

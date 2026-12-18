@@ -13,11 +13,18 @@ Technical status as of 18 December 2026:
 - [ ] Check npm/native security advisories; upgrade or remediate where compatible
 - [ ] Verify Expo-generated Android manifest and network traces on a signed release build
 - [ ] Test 18+ user flow, camera denial/withdrawal, lifecycle, clearing session, legacy recording deletion guidance and backup
-- [ ] Specify legal publisher/rights holder, privacy contact, effective date and jurisdiction; counsel review
-- [ ] Trademark clearance for BehavIQ and package/store identifiers
+- [x] Proposed legal publisher and intended owner designated by user: VionData Partners Pte Ltd, Singapore (19 December 2026)
+- [ ] Verify ACRA profile, legal spelling, UEN, registered office, corporate authority and relevant business activities; obtain internal approvals
+- [ ] Complete rights-chain review and signed assignments/licences where needed; verify corporate control of repository, developer accounts and signing keys
+- [ ] Confirm existing DPO or formally designate one; publish monitored business contact, approve data flow, retention, rights and breach processes
+- [ ] Confirm jurisdiction, contact and effective date; approve final privacy policy and terms with legal reviewer; assess launch territories
+- [ ] **BRAND HOLD:** exact/similar existing BehavIQ commercial products found; select a distinct working name or obtain documented legal clearance, then check trade marks and package/store identifiers (TRADEMARK_REVIEW.md). No public promotion under disputed name pending clearance.
 - [ ] Original content expert review, cognitive interviews, pilot and independent validation before claims
 - [ ] Approve and publish privacy notice, terms, final license notices; confirm compliance in relevant countries
 - [ ] Check repository visibility and contributor rights; no assumption public content can be reclaimed
 - [ ] Native build, device tests and signed APK/AAB review
 
 AdMob and Google Play Console excluded per owner instruction. Future integration is a separate privacy, SDK and notice review; no sensitive assessment data for advertising. The workflow can flag issues but cannot itself certify legal compliance or stop a manual release until repository/production gates are enforced.
+
+
+Ownership/compliance review 19 December 2026: documentation revised; proposed publisher confirmed by user, not an executed title transfer. Repository remains public. No regulator filing, trademark application, account transfer, name change or additional paid service was authorised or performed. Prior dependency and security findings remain open; no code changes in this revision.
